@@ -346,6 +346,19 @@ scripts/
 ```
 
 ---
+## 🤝 Contributing
+
+Contributions are welcome! If you'd like to improve EcoSort or fix an issue:
+
+1. Fork this repository.
+2. Create a new branch for your changes.
+3. Make your improvements.
+4. Test your changes locally.
+5. Submit a pull request with a clear description of your contribution.
+
+Please ensure your changes are relevant, tested, and well documented.
+
+Thank you for helping make waste management smarter and more sustainable! 🌱
 
 ## 🔒 Security
 
